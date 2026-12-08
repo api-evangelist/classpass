@@ -98,7 +98,12 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://classpass.com)
+- [Documentation](https://developers.classpass.com/)
+- [API reference](https://developers.classpass.com/specInfo)
+- [Pricing](https://classpass.com/plans)
 - [Blog](https://classpass.com/blog/)
+- [Terms of service](https://classpass.com/terms)
+- [Privacy policy](https://classpass.com/privacy)
 - [GitHub](https://github.com/classpass)
 
 ## API Evangelist rating
